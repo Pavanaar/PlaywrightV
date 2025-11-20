@@ -1,0 +1,6 @@
+
+{"validdata":   [{"url":"https://practicetestautomation.com/practice-test-login/","usn":"student","pwd":"Password123"},
+                 {"url":"https://practicetestautomation.com/practice-test-login/","usn":"student","pwd":"Password123"}],
+
+"invaliddata":  [{"url":"https://practicetestautomation.com/practice-test-login/","usn":"student","pwd":"Password"},
+                 {"url":"https://practicetestautomation.com/practice-test-login/","usn":"sent","pwd":"Password123"}]}
